@@ -1,0 +1,151 @@
+/* ── Mock seed data ── */
+
+export const MOCK_JOBS = [
+  {
+    id: 1, company: 'Simform Solutions', title: 'Node.js Backend Developer',
+    location: 'Ahmedabad', postedDate: '2 days ago', type: 'Full-time',
+    url: 'https://www.simform.com/careers/', careerPage: 'https://www.simform.com/careers/',
+    website: 'https://www.simform.com', skills: ['Node.js', 'Express', 'MongoDB', 'AWS'],
+    experience: '2-4 years', status: 'new', scrapedAt: new Date(Date.now() - 2*86400000).toISOString(),
+  },
+  {
+    id: 2, company: 'Bacancy Technology', title: 'Full Stack NodeJS Developer',
+    location: 'Ahmedabad', postedDate: '1 day ago', type: 'Full-time',
+    url: 'https://www.bacancytechnology.com/careers', careerPage: 'https://www.bacancytechnology.com/careers',
+    website: 'https://www.bacancytechnology.com', skills: ['Node.js', 'React', 'PostgreSQL', 'Docker'],
+    experience: '3-5 years', status: 'new', scrapedAt: new Date(Date.now() - 1*86400000).toISOString(),
+  },
+  {
+    id: 3, company: 'Credencys Solutions', title: 'Senior Node.js Developer',
+    location: 'Ahmedabad', postedDate: 'Today', type: 'Full-time',
+    url: 'https://www.credencys.com/careers', careerPage: 'https://www.credencys.com/careers',
+    website: 'https://www.credencys.com', skills: ['Node.js', 'NestJS', 'GraphQL', 'Redis'],
+    experience: '4-6 years', status: 'applied', scrapedAt: new Date().toISOString(),
+  },
+  {
+    id: 4, company: 'Magneto IT Solutions', title: 'Backend Developer (Node.js)',
+    location: 'Ahmedabad', postedDate: '3 days ago', type: 'Full-time',
+    url: 'https://www.magnetoitsolutions.com/career', careerPage: 'https://www.magnetoitsolutions.com/career',
+    website: 'https://magnetoitsolutions.com', skills: ['Node.js', 'Express', 'MySQL', 'REST APIs'],
+    experience: '2-3 years', status: 'new', scrapedAt: new Date(Date.now() - 3*86400000).toISOString(),
+  },
+  {
+    id: 5, company: 'Inexture Solutions', title: 'Node.js Developer',
+    location: 'Ahmedabad', postedDate: '5 days ago', type: 'Full-time',
+    url: 'https://inexture.com/careers', careerPage: 'https://inexture.com/careers',
+    website: 'https://inexture.com', skills: ['Node.js', 'Angular', 'MongoDB', 'Microservices'],
+    experience: '2-4 years', status: 'new', scrapedAt: new Date(Date.now() - 5*86400000).toISOString(),
+  },
+  {
+    id: 6, company: 'Techuz InfoWeb', title: 'Backend Engineer - Node.js',
+    location: 'Ahmedabad', postedDate: '1 week ago', type: 'Full-time',
+    url: 'https://www.techuz.com/careers/', careerPage: 'https://www.techuz.com/careers/',
+    website: 'https://www.techuz.com', skills: ['Node.js', 'TypeScript', 'PostgreSQL', 'AWS Lambda'],
+    experience: '3-5 years', status: 'new', scrapedAt: new Date(Date.now() - 7*86400000).toISOString(),
+  },
+  {
+    id: 7, company: 'Webkul Software', title: 'Node.js + Express Developer',
+    location: 'Remote / Ahmedabad', postedDate: 'Today', type: 'Remote',
+    url: 'https://webkul.com/careers/', careerPage: 'https://webkul.com/careers/',
+    website: 'https://webkul.com', skills: ['Node.js', 'Express.js', 'Redis', 'RabbitMQ'],
+    experience: '1-3 years', status: 'new', scrapedAt: new Date().toISOString(),
+  },
+  {
+    id: 8, company: 'SoluLab Inc', title: 'NodeJS Blockchain Developer',
+    location: 'Ahmedabad', postedDate: '4 days ago', type: 'Full-time',
+    url: 'https://solulab.com/careers/', careerPage: 'https://solulab.com/careers/',
+    website: 'https://solulab.com', skills: ['Node.js', 'Web3.js', 'Solidity', 'MongoDB'],
+    experience: '2-4 years', status: 'skipped', scrapedAt: new Date(Date.now() - 4*86400000).toISOString(),
+  },
+  {
+    id: 9, company: 'CMARIX Technolabs', title: 'Node.js API Developer',
+    location: 'Ahmedabad', postedDate: '2 days ago', type: 'Full-time',
+    url: 'https://www.cmarix.com/careers/', careerPage: 'https://www.cmarix.com/careers/',
+    website: 'https://cmarix.com', skills: ['Node.js', 'Express', 'DynamoDB', 'Serverless'],
+    experience: '2-5 years', status: 'new', scrapedAt: new Date(Date.now() - 2*86400000).toISOString(),
+  },
+  {
+    id: 10, company: 'Space-O Technologies', title: 'Full Stack Developer (Node + React)',
+    location: 'Ahmedabad', postedDate: '6 days ago', type: 'Full-time',
+    url: 'https://www.spaceotechnologies.com/careers/', careerPage: 'https://www.spaceotechnologies.com/careers/',
+    website: 'https://spaceotechnologies.com', skills: ['Node.js', 'React', 'MySQL', 'Docker', 'CI/CD'],
+    experience: '3-6 years', status: 'applied', scrapedAt: new Date(Date.now() - 6*86400000).toISOString(),
+  },
+];
+
+export const MOCK_EMAILS = [
+  { id: 1, sno: 1, name: 'Priya Sharma', to: 'hr@simform.com', company: 'Simform Solutions', subject: 'Node.js Developer — Rajan Amrutiya (4+ yrs backend)', status: 'sent', sentAt: new Date(Date.now() - 1*86400000).toISOString(), opened: true },
+  { id: 2, sno: 2, name: 'Ankita Patel', to: 'careers@bacancytechnology.com', company: 'Bacancy Technology', subject: 'Experienced Node.js Engineer — Open to Opportunities', status: 'sent', sentAt: new Date(Date.now() - 2*86400000).toISOString(), opened: false },
+  { id: 3, sno: 3, name: 'Deepak Verma', to: 'hr@credencys.com', company: 'Credencys Solutions', subject: 'Node.js + NestJS Developer — Portfolio & Resume Attached', status: 'queued', sentAt: null, opened: false },
+  { id: 4, sno: 4, name: 'Sneha Joshi', to: 'jobs@magnetoitsolutions.com', company: 'Magneto IT Solutions', subject: 'Application: Backend Developer (Node.js) Role', status: 'queued', sentAt: null, opened: false },
+  { id: 5, sno: 5, name: 'Rahul Mehta', to: 'talent@inexture.com', company: 'Inexture Solutions', subject: 'Senior Node.js Engineer — Available Immediately', status: 'failed', sentAt: new Date(Date.now() - 3*86400000).toISOString(), opened: false, error: 'SMTP rate limit exceeded' },
+  { id: 6, sno: 6, name: 'Pooja Agarwal', to: 'hr@techuz.com', company: 'Techuz InfoWeb', subject: 'Node.js + TypeScript Backend Developer Inquiry', status: 'queued', sentAt: null, opened: false },
+  { id: 7, sno: 7, name: 'Vikram Singh', to: 'hr@webkul.com', company: 'Webkul Software', subject: 'Full-Stack Node.js Developer — Remote/Hybrid Flexible', status: 'sent', sentAt: new Date(Date.now() - 4*3600000).toISOString(), opened: true },
+  { id: 8, sno: 8, name: 'Kavya Nair', to: 'career@solulab.com', company: 'SoluLab Inc', subject: 'Application: Node.js Backend Developer — Rajan Amrutiya', status: 'queued', sentAt: null, opened: false },
+];
+
+export const MOCK_COMPANIES_DISCOVERED = [
+  { name: 'Simform Solutions', website: 'https://simform.com', source: 'web_search', status: 'scraped', jobsFound: 1 },
+  { name: 'Bacancy Technology', website: 'https://bacancytechnology.com', source: 'web_search', status: 'scraped', jobsFound: 1 },
+  { name: 'Credencys Solutions', website: 'https://credencys.com', source: 'web_search', status: 'scraped', jobsFound: 1 },
+  { name: 'Magneto IT Solutions', website: 'https://magnetoitsolutions.com', source: 'web_search', status: 'scraped', jobsFound: 1 },
+  { name: 'Inexture Solutions', website: 'https://inexture.com', source: 'web_search', status: 'scraped', jobsFound: 1 },
+  { name: 'Techuz InfoWeb', website: 'https://techuz.com', source: 'web_search', status: 'scraped', jobsFound: 1 },
+  { name: 'Webkul Software', website: 'https://webkul.com', source: 'web_search', status: 'scraped', jobsFound: 1 },
+  { name: 'SoluLab Inc', website: 'https://solulab.com', source: 'web_search', status: 'scraped', jobsFound: 1 },
+  { name: 'CMARIX Technolabs', website: 'https://cmarix.com', source: 'web_search', status: 'scraped', jobsFound: 1 },
+  { name: 'Space-O Technologies', website: 'https://spaceotechnologies.com', source: 'web_search', status: 'scraped', jobsFound: 1 },
+  { name: 'Egnyte Technologies', website: 'https://egnyte.com', source: 'web_search', status: 'no_career_page', jobsFound: 0 },
+  { name: 'Tatvasoft', website: 'https://tatvasoft.com', source: 'web_search', status: 'scraped', jobsFound: 0 },
+  { name: 'Emorphis Technologies', website: 'https://emorphis.com', source: 'web_search', status: 'error', jobsFound: 0 },
+  { name: 'Aalpha Information Systems', website: 'https://aalpha.net', source: 'web_search', status: 'scraped', jobsFound: 0 },
+  { name: 'Infilon Technologies', website: 'https://infilon.com', source: 'web_search', status: 'scraped', jobsFound: 0 },
+];
+
+export const PIPELINE_STEPS = [
+  { id: 1, icon: '🔍', label: 'Web Discovery', desc: 'Google search queries to find 100+ software companies', color: 'cyan' },
+  { id: 2, icon: '🗺️', label: 'Career Page Hunt', desc: 'Locate hiring pages via URL patterns, regex & subdomains', color: 'violet' },
+  { id: 3, icon: '📄', label: 'Job Extraction', desc: 'Parse HTML with 4 fallback strategies to extract listings', color: 'emerald' },
+  { id: 4, icon: '🔎', label: 'Relevance Filter', desc: 'Match keywords and recency (≤30 days) for Node.js roles', color: 'amber' },
+  { id: 5, icon: '📧', label: 'HR Outreach', desc: 'Personalized emails with CV via Gmail SMTP + rate limiting', color: 'rose' },
+];
+
+export const SCRAPE_LOG_SEED = [
+  { type: 'info',    time: '12:31:00', msg: '🚀 Job Scraper Started (Agentic Mode)' },
+  { type: 'info',    time: '12:31:01', msg: '📍 Target: Node.js Developer | 📅 Max age: 30 days' },
+  { type: 'info',    time: '12:31:02', msg: '🌍 Location: Ahmedabad | 🎯 Target: 100+ companies' },
+  { type: 'info',    time: '12:31:03', msg: '🔎 Searching: "software development companies in ahmedabad india"' },
+  { type: 'success', time: '12:31:08', msg: '✅ Found: Simform Solutions — https://simform.com' },
+  { type: 'success', time: '12:31:09', msg: '✅ Found: Bacancy Technology — https://bacancytechnology.com' },
+  { type: 'success', time: '12:31:10', msg: '✅ Found: Credencys Solutions — https://credencys.com' },
+  { type: 'info',    time: '12:31:13', msg: '🔎 Searching: "IT companies in ahmedabad"' },
+  { type: 'success', time: '12:31:18', msg: '✅ Found: Magneto IT Solutions — https://magnetoitsolutions.com' },
+  { type: 'success', time: '12:31:19', msg: '✅ Found: Inexture Solutions — https://inexture.com' },
+  { type: 'info',    time: '12:31:24', msg: '🏢 Processing: Simform Solutions' },
+  { type: 'info',    time: '12:31:24', msg: '  🔍 Trying direct URL patterns...' },
+  { type: 'success', time: '12:31:26', msg: '  ✅ Found career page: https://simform.com/careers/' },
+  { type: 'info',    time: '12:31:26', msg: '  📄 Scraping jobs from https://simform.com/careers/' },
+  { type: 'success', time: '12:31:28', msg: '  ✅ Found 1 relevant job(s)' },
+  { type: 'info',    time: '12:31:31', msg: '🏢 Processing: Bacancy Technology' },
+  { type: 'success', time: '12:31:35', msg: '  ✅ Found career page: https://bacancytechnology.com/careers' },
+  { type: 'success', time: '12:31:37', msg: '  ✅ Found 1 relevant job(s)' },
+  { type: 'warn',    time: '12:31:43', msg: '⚠️  Emorphis: timeout after 15000ms' },
+  { type: 'success', time: '12:31:50', msg: '💾 Results saved to jobResults.json' },
+  { type: 'success', time: '12:31:50', msg: '✅ Scraping Complete! 10 companies with jobs found.' },
+];
+
+export const EMAIL_LOG_SEED = [
+  { type: 'info',    time: '13:00:00', msg: '══════════════════════════ HR Email Outreach ══' },
+  { type: 'info',    time: '13:00:00', msg: ' Mode        : 🔴 LIVE SEND' },
+  { type: 'info',    time: '13:00:00', msg: ' Sender      : Rajan Amrutiya <rajan@gmail.com>' },
+  { type: 'info',    time: '13:00:00', msg: ' Total       : 8 contacts | Limit: 50 this session' },
+  { type: 'info',    time: '13:00:00', msg: ' CV Attached : ✅ ~/cv1.pdf' },
+  { type: 'info',    time: '13:00:01', msg: '════════════════════════════════════════════════' },
+  { type: 'success', time: '13:00:09', msg: '[1/8] ✅ Sent → hr@simform.com (Priya Sharma)' },
+  { type: 'success', time: '13:00:17', msg: '[2/8] ✅ Sent → careers@bacancytechnology.com (Ankita Patel)' },
+  { type: 'error',   time: '13:00:26', msg: '[5/8] ❌ FAIL → talent@inexture.com — SMTP rate limit exceeded' },
+  { type: 'success', time: '13:00:35', msg: '[7/8] ✅ Sent → hr@webkul.com (Vikram Singh)' },
+  { type: 'info',    time: '13:00:35', msg: '════════════ Session Complete ════════════════' },
+  { type: 'info',    time: '13:00:35', msg: ' ✅ Sent this session : 3  |  ❌ Failed : 1' },
+  { type: 'info',    time: '13:00:35', msg: ' 💾 Log saved to: ./sendLog.json' },
+];

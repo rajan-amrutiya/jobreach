@@ -1,0 +1,16 @@
+{
+  "name": "jobreach-mail-sender",
+  "version": "1.0.0",
+  "description": "Gmail SMTP outreach sender for jobreach",
+  "main": "mail_sender.js",
+  "scripts": {
+    "dry-run": "node mail_sender.js --dry-run --limit=10",
+    "send": "node mail_sender.js --limit=50"
+  },
+  "author": "Rajan Amrutiya",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "nodemailer": "^8.0.7"
+  }
+}

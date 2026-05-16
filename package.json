@@ -1,0 +1,22 @@
+{
+  "name": "jobreach",
+  "version": "1.0.0",
+  "description": "Automated job scraper + HR email outreach platform",
+  "main": "server.js",
+  "scripts": {
+    "server": "node server.js",
+    "dev:ui": "cd web && npm run dev",
+    "start": "node server.js"
+  },
+  "keywords": ["job-scraper", "hr-outreach", "email-automation", "nodejs"],
+  "author": "Rajan Amrutiya <rajanamrutiya001@gmail.com>",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.15.2",
+    "cheerio": "^1.0.0-rc.12",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "nodemailer": "^8.0.7"
+  }
+}

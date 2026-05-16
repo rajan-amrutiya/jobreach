@@ -1,0 +1,60 @@
+.header {
+  position: fixed;
+  top: 0; left: var(--sidebar-w); right: 0;
+  height: var(--header-h);
+  background: rgba(28,28,30,0.88);
+  backdrop-filter: blur(24px) saturate(160%);
+  -webkit-backdrop-filter: blur(24px) saturate(160%);
+  border-bottom: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 24px;
+  z-index: 90;
+  transition: left 0.22s cubic-bezier(.4,0,.2,1);
+}
+
+.header-left  { display: flex; align-items: center; gap: 16px; }
+.breadcrumb   { display: flex; align-items: center; gap: 5px; font-size: 0.84rem; }
+.bc-root      { color: var(--muted); }
+.bc-sep       { color: var(--muted2); }
+.bc-current   { color: var(--text); font-weight: 600; }
+
+.header-status {
+  display: flex; align-items: center; gap: 5px;
+  background: var(--green-bg);
+  border-radius: 99px; padding: 3px 10px;
+}
+.status-label { font-size: 0.72rem; font-weight: 600; color: var(--green); letter-spacing: 0.01em; }
+
+.header-right { display: flex; align-items: center; gap: 10px; }
+
+.model-badge {
+  display: flex; align-items: center; gap: 5px;
+  background: var(--surface2); border: 1px solid var(--border);
+  border-radius: 6px; padding: 4px 10px;
+  font-size: 0.72rem; font-weight: 600; color: var(--text2);
+}
+
+.icon-btn {
+  width: 34px; height: 34px; border-radius: var(--radius-sm);
+  background: var(--surface2); border: 1px solid var(--border);
+  color: var(--muted); cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  position: relative; transition: background 0.13s, color 0.13s;
+}
+.icon-btn:hover { background: var(--surface3); color: var(--text2); }
+
+.notif-dot {
+  position: absolute; top: 6px; right: 6px;
+  width: 6px; height: 6px; border-radius: 50%;
+  background: var(--red); border: 1.5px solid var(--bg2);
+}
+
+.avatar {
+  width: 30px; height: 30px; border-radius: 50%;
+  background: var(--blue); color: #fff;
+  font-size: 0.65rem; font-weight: 700; letter-spacing: 0.04em;
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer;
+}
+
+.btn.running { opacity: 0.75; }
